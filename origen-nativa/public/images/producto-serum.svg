@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="Sérum Exfoliante de Origen Natural 30 ml - Origen Nativa">
+  <defs>
+    <linearGradient id="bgSerum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="58%" stop-color="#F4EEE3"/>
+      <stop offset="100%" stop-color="#E6DED0"/>
+    </linearGradient>
+    <radialGradient id="glowSerum" cx="30%" cy="22%" r="68%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E1DCD2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plinthSerumTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6F1E8"/>
+      <stop offset="55%" stop-color="#E9E1D4"/>
+      <stop offset="100%" stop-color="#DCD3C4"/>
+    </linearGradient>
+    <linearGradient id="plinthSerumFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E3DBD0"/>
+      <stop offset="100%" stop-color="#C8BDB0"/>
+    </linearGradient>
+    <linearGradient id="amberDropperBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F2A11"/>
+      <stop offset="20%" stop-color="#9A5B25"/>
+      <stop offset="38%" stop-color="#CC8A45"/>
+      <stop offset="58%" stop-color="#7B451B"/>
+      <stop offset="84%" stop-color="#4A2710"/>
+      <stop offset="100%" stop-color="#2D1608"/>
+    </linearGradient>
+    <linearGradient id="capDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1E1D"/>
+      <stop offset="36%" stop-color="#3E3D3B"/>
+      <stop offset="76%" stop-color="#242423"/>
+      <stop offset="100%" stop-color="#151514"/>
+    </linearGradient>
+    <linearGradient id="cottonPaper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEE8DD"/>
+      <stop offset="24%" stop-color="#FDFBF7"/>
+      <stop offset="78%" stop-color="#F6F1E7"/>
+      <stop offset="100%" stop-color="#E0D8C9"/>
+    </linearGradient>
+    <linearGradient id="specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#FFFDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldDrop" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FCE3A1"/>
+      <stop offset="52%" stop-color="#DDA042"/>
+      <stop offset="100%" stop-color="#A86622"/>
+    </linearGradient>
+    <filter id="blurShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grainS">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="f"><feFuncA type="linear" slope="0.032"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="f" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#grainS)">
+    <rect width="900" height="1125" fill="url(#bgSerum)"/>
+    <rect width="900" height="1125" fill="url(#glowSerum)"/>
+
+    <!-- Sunlit architectural arch backdrop -->
+    <path d="M150 960 L150 385 C150 205 285 110 450 110 C615 110 750 205 750 385 L750 960 Z" fill="#EAE2D5" opacity="0.58"/>
+
+    <!-- Soft botanical wall shadows -->
+    <g filter="url(#blurShadow)" opacity="0.18" fill="#556B2F">
+      <ellipse cx="170" cy="260" rx="95" ry="22" transform="rotate(-26 170 260)"/>
+      <ellipse cx="240" cy="340" rx="80" ry="18" transform="rotate(14 240 340)"/>
+      <ellipse cx="730" cy="290" rx="88" ry="20" transform="rotate(-32 730 290)"/>
+    </g>
+
+    <!-- Fine botanical line-art of White Willow & Calendula behind product -->
+    <g opacity="0.34" fill="none" stroke="#556B2F" stroke-width="1.5">
+      <path d="M240 810 C225 655 245 480 305 315"/>
+      <path d="M262 560 C215 530 185 495 168 455 C208 468 242 505 262 560 Z" fill="#556B2F" fill-opacity="0.12"/>
+      <path d="M276 475 C238 430 218 385 212 342 C248 370 268 418 276 475 Z" fill="#556B2F" fill-opacity="0.12"/>
+      <path d="M645 815 C670 670 658 510 618 365"/>
+      <path d="M652 570 C698 542 732 506 752 468 C710 482 674 520 652 570 Z" fill="#556B2F" fill-opacity="0.12"/>
+    </g>
+
+    <!-- Studio surface -->
+    <rect x="0" y="842" width="900" height="283" fill="#EBE4D8"/>
+
+    <!-- Travertine stone pedestal -->
+    <ellipse cx="475" cy="968" rx="285" ry="34" fill="#AE9F8E" opacity="0.32" filter="url(#blurShadow)"/>
+    <polygon points="210,805 690,805 728,836 172,836" fill="url(#plinthSerumTop)"/>
+    <rect x="172" y="836" width="556" height="128" rx="3" fill="url(#plinthSerumFront)"/>
+    <line x1="172" y1="836" x2="728" y2="836" stroke="#FAF6EE" stroke-width="2" opacity="0.78"/>
+    <path d="M205 882 Q385 874 530 886 T695 878" fill="none" stroke="#B7AC9C" stroke-width="1.4" opacity="0.48"/>
+
+    <!-- Bottle cast shadow -->
+    <ellipse cx="458" cy="824" rx="140" ry="20" fill="#7D6C58" opacity="0.34" filter="url(#blurShadow)"/>
+
+    <!-- 30 ML AMBER GLASS SERUM DROPPER BOTTLE -->
+    <g transform="translate(310, 214)">
+      <!-- Dropper rubber bulb -->
+      <path d="M98 44 C98 12 118 0 140 0 C162 0 182 12 182 44 L186 130 L94 130 Z" fill="url(#capDark)"/>
+      <path d="M114 22 C118 12 128 8 136 8 L132 120 L114 120 Z" fill="#FFFFFF" opacity="0.09"/>
+
+      <!-- Ribbed collar cap -->
+      <rect x="74" y="130" width="132" height="62" rx="7" fill="url(#capDark)"/>
+      <g stroke="#565452" stroke-width="1.4" opacity="0.45">
+        <line x1="90" y1="130" x2="90" y2="192"/>
+        <line x1="106" y1="130" x2="106" y2="192"/>
+        <line x1="122" y1="130" x2="122" y2="192"/>
+        <line x1="138" y1="130" x2="138" y2="192"/>
+        <line x1="154" y1="130" x2="154" y2="192"/>
+        <line x1="170" y1="130" x2="170" y2="192"/>
+        <line x1="186" y1="130" x2="186" y2="192"/>
+      </g>
+
+      <!-- Amber glass shoulder & bottle body -->
+      <path d="M84 192 L196 192 L196 212 C196 238 274 252 274 316 L274 574 C274 596 256 610 232 610 L48 610 C24 610 6 596 6 574 L6 316 C6 252 84 238 84 212 Z" fill="url(#amberDropperBody)"/>
+
+      <!-- Warm backlit liquid glow inside amber glass -->
+      <ellipse cx="132" cy="445" rx="88" ry="105" fill="#EAAD5A" opacity="0.22"/>
+      <path d="M10 564 C10 582 26 592 50 592 L230 592 C254 592 270 582 270 564 L270 580 C270 598 254 610 230 610 L50 610 C26 610 10 598 10 580 Z" fill="#2A1407" opacity="0.68"/>
+
+      <!-- Crisp glass highlights -->
+      <path d="M36 318 C36 276 84 254 96 226 L108 232 C94 262 62 282 62 322 L62 568 L36 568 Z" fill="url(#specular)"/>
+      <rect x="238" y="314" width="10" height="252" rx="5" fill="#FFFDF7" opacity="0.18"/>
+
+      <!-- Minimalist Textured Cotton Label -->
+      <rect x="18" y="328" width="244" height="222" rx="3" fill="url(#cottonPaper)"/>
+      <rect x="28" y="338" width="224" height="202" fill="none" stroke="#D5CCBE" stroke-width="1.1"/>
+
+      <!-- Botanical emblem -->
+      <g transform="translate(140, 368)" fill="none" stroke="#556B2F" stroke-width="1.4">
+        <path d="M0 16 C-8 6 -8 -6 0 -15 C8 -6 8 6 0 16 Z"/>
+        <line x1="0" y1="-12" x2="0" y2="16"/>
+      </g>
+
+      <text x="140" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="5" fill="#2B2B2B">ORIGEN</text>
+      <text x="140" y="430" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="5" fill="#556B2F">NATIVA</text>
+      <line x1="88" y1="446" x2="192" y2="446" stroke="#C86D51" stroke-width="1" opacity="0.75"/>
+      <text x="140" y="472" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="2.8" fill="#2B2B2B">SÉRUM EXFOLIANTE</text>
+      <text x="140" y="492" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" letter-spacing="1.6" fill="#6F6960">DE ORIGEN NATURAL</text>
+      <text x="140" y="520" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13.5" fill="#C86D51">30 ml · Sauce blanco &amp; Caléndula</text>
+    </g>
+
+    <!-- Floating Golden Luminous Drop Accent (Right) -->
+    <g transform="translate(658, 520)">
+      <path d="M0 0 C0 0 -22 36 -22 54 C-22 68 -12 78 0 78 C12 78 22 68 22 54 C22 36 0 0 0 0 Z" fill="url(#goldDrop)"/>
+      <ellipse cx="-6" cy="46" rx="5" ry="11" transform="rotate(-14 -6 46)" fill="#FFFDF7" opacity="0.74"/>
+    </g>
+
+    <!-- Dried Calendula Blossom resting on travertine plinth -->
+    <g transform="translate(268, 804)">
+      <g fill="#E49F44">
+        <ellipse cx="0" cy="-22" rx="7" ry="16"/>
+        <ellipse cx="0" cy="22" rx="7" ry="16"/>
+        <ellipse cx="-22" cy="0" rx="16" ry="7"/>
+        <ellipse cx="22" cy="0" rx="16" ry="7"/>
+        <ellipse cx="-16" cy="-16" rx="7" ry="16" transform="rotate(-45 -16 -16)" fill="#EDB464"/>
+        <ellipse cx="16" cy="-16" rx="7" ry="16" transform="rotate(45 16 -16)" fill="#EDB464"/>
+        <ellipse cx="-16" cy="16" rx="7" ry="16" transform="rotate(45 -16 16)" fill="#EDB464"/>
+        <ellipse cx="16" cy="16" rx="7" ry="16" transform="rotate(-45 16 16)" fill="#EDB464"/>
+      </g>
+      <circle cx="0" cy="0" r="10" fill="#C86D51"/>
+    </g>
+
+    <!-- Minimal editorial frame -->
+    <rect x="28" y="28" width="844" height="1069" fill="none" stroke="#556B2F" stroke-width="0.9" opacity="0.16"/>
+  </g>
+</svg>

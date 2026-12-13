@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Camila Méndez - Estado inicial antes del ritual con Sérum Exfoliante">
+  <defs>
+    <linearGradient id="cAntesBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7E1D6"/>
+      <stop offset="100%" stop-color="#D5CCB9"/>
+    </linearGradient>
+    <radialGradient id="cAntesAura" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#DDD5C6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C8BEAD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#cAntesBg)"/>
+  <rect width="800" height="600" fill="url(#cAntesAura)"/>
+  <!-- Subtle organic skin texture grid motif (uneven / dull texture representation) -->
+  <g opacity="0.28" stroke="#8C8070" fill="none">
+    <circle cx="400" cy="275" r="148" stroke-width="1.2" stroke-dasharray="5 7"/>
+    <circle cx="400" cy="275" r="108" stroke-width="1"/>
+    <circle cx="352" cy="242" r="22" stroke-width="1"/>
+    <circle cx="445" cy="296" r="28" stroke-width="1"/>
+    <circle cx="386" cy="318" r="18" stroke-width="1"/>
+  </g>
+  <!-- Botanical silhouette outline -->
+  <g transform="translate(400, 275)" fill="none" stroke="#6E655A" stroke-width="1.4" opacity="0.55">
+    <path d="M0 58 C-28 24 -28 -22 0 -56 C28 -22 28 24 0 58 Z"/>
+    <line x1="0" y1="-44" x2="0" y2="58"/>
+    <path d="M0 10 L-16 -6 M0 -8 L16 -24"/>
+  </g>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4A453F">Semana 1 · Piel opaca y poros obstruidos</text>
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2.4" fill="#6F685F">ESPACIO LISTO PARA FOTO REAL (ANTES)</text>
+</svg>

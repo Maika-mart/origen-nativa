@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Camila Méndez - Resultado luminoso después del ritual con Sérum Exfoliante">
+  <defs>
+    <linearGradient id="cDespBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="55%" stop-color="#F7EFE0"/>
+      <stop offset="100%" stop-color="#ECE0CA"/>
+    </linearGradient>
+    <radialGradient id="cSunGlow" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.98"/>
+      <stop offset="55%" stop-color="#F7DDA8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FDFBF7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#cDespBg)"/>
+  <rect width="800" height="600" fill="url(#cSunGlow)"/>
+  <!-- Luminous smooth radial rings -->
+  <g fill="none" stroke="#C86D51">
+    <circle cx="400" cy="275" r="154" stroke-width="1" opacity="0.28"/>
+    <circle cx="400" cy="275" r="114" stroke-width="1.2" opacity="0.4"/>
+    <circle cx="400" cy="275" r="76" stroke-width="1" opacity="0.24"/>
+  </g>
+  <!-- Radiant botanical star & calendula glow -->
+  <g transform="translate(400, 275)">
+    <path d="M0 -62 C10 -18 18 -10 62 0 C18 10 10 18 0 62 C-10 18 -18 10 -62 0 C-18 -10 -10 -18 0 -62 Z" fill="#C86D51" opacity="0.18"/>
+    <path d="M0 54 C-24 22 -24 -20 0 -52 C24 -20 24 22 0 54 Z" fill="#556B2F" opacity="0.86"/>
+    <line x1="0" y1="-40" x2="0" y2="54" stroke="#FDFBF7" stroke-width="1.5"/>
+    <circle cx="52" cy="-42" r="5" fill="#E3A44B"/>
+    <circle cx="-58" cy="34" r="4" fill="#C86D51" opacity="0.7"/>
+  </g>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#556B2F">Semana 6 · Tono uniforme y luminosidad natural</text>
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2.4" fill="#C86D51">ESPACIO LISTO PARA FOTO REAL (DESPUÉS)</text>
+</svg>

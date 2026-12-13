@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sofía Villalba - Resultado con fuerza, brillo y control del frizz">
+  <defs>
+    <linearGradient id="sDespBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="52%" stop-color="#F2EFE4"/>
+      <stop offset="100%" stop-color="#E2DFD0"/>
+    </linearGradient>
+    <radialGradient id="sGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#D7E2CA" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FDFBF7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sDespBg)"/>
+  <rect width="800" height="600" fill="url(#sGlow)"/>
+  <!-- Smooth, flowing silk hair waves -->
+  <g fill="none" stroke="#556B2F" stroke-linecap="round">
+    <path d="M160 228 C260 198 340 258 440 228 C540 198 600 242 650 222" stroke-width="2.6" opacity="0.72"/>
+    <path d="M150 274 C255 244 335 304 440 274 C545 244 605 288 655 268" stroke-width="3.2" opacity="0.9"/>
+    <path d="M165 320 C265 290 345 350 445 320 C545 290 600 334 645 314" stroke-width="2.2" opacity="0.58"/>
+  </g>
+  <!-- Subtle golden jojoba & bamboo highlight -->
+  <circle cx="400" cy="275" r="146" fill="none" stroke="#C86D51" stroke-width="1" opacity="0.28"/>
+  <circle cx="485" cy="224" r="6" fill="#E3A44B" opacity="0.85"/>
+  <circle cx="310" cy="316" r="5" fill="#556B2F" opacity="0.65"/>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#556B2F">Semana 5 · Brillo natural, suavidad y control de frizz</text>
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2.4" fill="#C86D51">ESPACIO LISTO PARA FOTO REAL (DESPUÉS)</text>
+</svg>

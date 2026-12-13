@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ORIGEN NATIVA — Cosmética botánica para conectar con tu piel</title>
+    <meta
+      name="description"
+      content="ORIGEN NATIVA: cosmética botánica y cuidado personal natural (línea facial y capilar). Productos 100% naturales, veganos, cruelty free y elaborados a mano de forma consciente."
+    />
+    <meta name="theme-color" content="#556B2F" />
+
+    <!-- Tipografías editoriales: Cormorant Garamond (Serif) + Plus Jakarta Sans (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon botánico minimalista -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23556B2F'/%3E%3Cpath d='M32 48 C22 38 22 24 32 14 C42 24 42 38 32 48 Z' fill='none' stroke='%23FDFBF7' stroke-width='2.6'/%3E%3Cline x1='32' y1='19' x2='32' y2='48' stroke='%23FDFBF7' stroke-width='2.2'/%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+
+  <body>
+    <!-- ======================================================================
+         NAVEGACIÓN SUPERIOR FIJA (Glassmorphism suave sobre #FDFBF7)
+    ======================================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-logo" aria-label="ORIGEN NATIVA — Inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21C7.5 16.5 7.5 8.5 12 3c4.5 5.5 4.5 13.5 0 18Z" />
+              <line x1="12" y1="6" x2="12" y2="21" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-name">ORIGEN NATIVA</span>
+            <span class="brand-tagline">Cosmética Botánica</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navegación principal">
+          <a href="#quienes-somos" class="nav-link">Quiénes Somos</a>
+          <a href="#productos" class="nav-link">Productos Destacados</a>
+          <a href="#testimonios" class="nav-link">Experiencia de Clientes</a>
+          <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Menú lateral móvil -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__backdrop" data-close-drawer></div>
+      <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Menú móvil">
+        <div class="mobile-drawer__top">
+          <span class="brand-name">ORIGEN NATIVA</span>
+          <button type="button" class="mobile-drawer__close" data-close-drawer aria-label="Cerrar menú">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mobile-drawer__nav" aria-label="Enlaces principales">
+          <a href="#quienes-somos" class="mobile-drawer__link">Quiénes Somos</a>
+          <a href="#productos" class="mobile-drawer__link">Productos Destacados</a>
+          <a href="#testimonios" class="mobile-drawer__link">Experiencia de Clientes</a>
+          <a href="#contacto" class="mobile-drawer__link">Contacto</a>
+        </nav>
+
+        <div class="mobile-drawer__footer">
+          <a href="#" data-wa-general target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main id="inicio">
+      <!-- ====================================================================
+           1. HERO PRINCIPAL (Portada Editorial)
+      ===================================================================== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-pill reveal">
+              <span class="hero-pill__dot" aria-hidden="true"></span>
+              Cosmética botánica consciente
+            </span>
+
+            <h1 class="hero-title reveal reveal-delay-1" id="hero-title">
+              Cosmética botánica para <em>conectar con tu piel</em>
+            </h1>
+
+            <p class="hero-subtitle reveal reveal-delay-2">
+              Productos 100% naturales, veganos y elaborados a mano de forma consciente.
+            </p>
+
+            <div class="hero-actions reveal reveal-delay-3">
+              <a href="#productos" class="btn btn--primary">
+                <span>Ver catálogo</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="#quienes-somos" class="btn btn--text">Conocer nuestra filosofía</a>
+            </div>
+
+            <div class="hero-highlights reveal reveal-delay-3" aria-label="Atributos de la marca">
+              <div>
+                <span class="hero-highlight__label">100% Vegano</span>
+                <span class="hero-highlight__caption">Cruelty free y origen vegetal</span>
+              </div>
+              <div>
+                <span class="hero-highlight__label">Sin Sulfatos</span>
+                <span class="hero-highlight__caption">Libre de parabenos y siliconas</span>
+              </div>
+              <div>
+                <span class="hero-highlight__label">Vidrio Ámbar</span>
+                <span class="hero-highlight__caption">Reutilizable y biodegradable</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay-2">
+            <div class="hero-frame">
+              <img
+                src="./public/images/hero-botanical.svg"
+                alt="Colección botánica de Origen Nativa sobre piedra travertino con ramas de olivo y pétalos de caléndula"
+                width="1200"
+                height="960"
+              />
+            </div>
+
+            <div class="hero-badge" aria-label="Elaboración artesanal">
+              <span class="hero-badge__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+              <span>
+                <strong class="hero-badge__title">Lotes pequeños</strong>
+                <span class="hero-badge__desc">Formulación artesanal facial y capilar</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           2. FILOSOFÍA Y PILARES DE MARCA (Quiénes Somos)
+      ===================================================================== -->
+      <section class="section section--warm" id="quienes-somos" aria-labelledby="philosophy-title">
+        <div class="container">
+          <div class="philosophy-manifesto">
+            <div class="philosophy-media reveal">
+              <div class="philosophy-frame">
+                <img
+                  src="./public/images/philosophy-ritual.svg"
+                  alt="Elaboración botánica artesanal de Origen Nativa con mortero cerámico, caléndula y aceites puros"
+                  loading="lazy"
+                  width="900"
+                  height="1125"
+                />
+              </div>
+            </div>
+
+            <div class="philosophy-copy reveal reveal-delay-1">
+              <span class="eyebrow">Quiénes Somos</span>
+              <h2 class="section-title" id="philosophy-title">
+                Un ritual consciente que respeta <em>los tiempos de la tierra</em>
+              </h2>
+              <blockquote class="philosophy-quote">
+                “Creemos que el cuidado personal debe ser un ritual de conexión profunda con la naturaleza. Por eso,
+                elaboramos cada fórmula de forma consciente, respetando tanto los tiempos de la tierra como el
+                equilibrio de tu piel.”
+              </blockquote>
+              <p class="section-subtitle">
+                Cada activo vegetal es seleccionado por su pureza, biodisponibilidad y suavidad, creando fórmulas
+                honestas para tu rutina facial y capilar diaria.
+              </p>
+
+              <div class="philosophy-meta">
+                <span class="philosophy-meta__item">
+                  <span class="philosophy-meta__dot" aria-hidden="true"></span>
+                  Línea facial y capilar botánica
+                </span>
+                <span class="philosophy-meta__item">
+                  <span class="philosophy-meta__dot" aria-hidden="true"></span>
+                  Hecho a mano en pequeñas partidas
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Pilares de Marca -->
+          <div class="pillars-grid">
+            <article class="pillar-card reveal reveal-delay-1">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21c-4.5-3.2-8-6.4-8-10.5A4.5 4.5 0 0 1 12 7.6 4.5 4.5 0 0 1 20 10.5C20 14.6 16.5 17.8 12 21Z" />
+                  <path d="M12 12.5c1.5-1.5 3-2 4.5-2" />
+                </svg>
+              </div>
+              <h3 class="pillar-card__title">Cruelty Free &amp; Vegano</h3>
+              <p class="pillar-card__text">
+                Ninguno de nuestros insumos ni productos se prueba en animales.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal reveal-delay-2">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                  <path d="M12 18a4 4 0 0 0 4-4" />
+                </svg>
+              </div>
+              <h3 class="pillar-card__title">Ingredientes Puros</h3>
+              <p class="pillar-card__text">
+                Aceites esenciales y extractos botánicos sin parabenos ni sulfatos.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal reveal-delay-3">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+                  <path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.89 1.77 1.77 0 0 0 0-1.78l-1.15-2" />
+                  <path d="m14 16-3 3 3 3" />
+                  <path d="M8.293 13.596 7.196 9.5 3.1 10.598" />
+                  <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" />
+                  <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />
+                </svg>
+              </div>
+              <h3 class="pillar-card__title">Empaque Sostenible</h3>
+              <p class="pillar-card__text">
+                Envases de vidrio reutilizables y embalaje biodegradable.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           3. CATÁLOGO DE PRODUCTOS DESTACADOS (Ficha informativa premium)
+      ===================================================================== -->
+      <section class="section" id="productos" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="catalog-toolbar">
+            <div class="section-header reveal">
+              <span class="eyebrow">Catálogo Botánico</span>
+              <h2 class="section-title" id="catalog-title">
+                Productos <em>Destacados</em>
+              </h2>
+              <p class="section-subtitle">
+                Explorá la ficha técnica completa de cada fórmula: activos vegetales, beneficios y modo de uso
+                consciente.
+              </p>
+            </div>
+
+            <div class="filter-pills reveal reveal-delay-1" role="group" aria-label="Filtrar productos por línea">
+              <button type="button" class="filter-pill is-active" data-filter="todos" aria-pressed="true">
+                Todos
+              </button>
+              <button type="button" class="filter-pill" data-filter="facial" aria-pressed="false">
+                Línea Facial
+              </button>
+              <button type="button" class="filter-pill" data-filter="capilar" aria-pressed="false">
+                Línea Capilar
+              </button>
+            </div>
+          </div>
+
+          <!-- Tarjetas generadas dinámicamente desde assets/js/config.js -->
+          <div class="products-grid" id="products-grid"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           4. EXPERIENCIA DE CLIENTES (Casos reales + Comparativa Antes/Después)
+      ===================================================================== -->
+      <section class="section section--warm" id="testimonios" aria-labelledby="testimonials-title">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <span class="eyebrow">Experiencia de Clientes</span>
+            <h2 class="section-title" id="testimonials-title">
+              Historias reales de <em>piel y cabello</em> en equilibrio
+            </h2>
+            <p class="section-subtitle">
+              Deslizá el control sobre cada tarjeta para explorar la comparativa de evolución antes y después de
+              incorporar nuestros rituales botánicos.
+            </p>
+          </div>
+
+          <!-- Tarjetas generadas dinámicamente desde assets/js/config.js -->
+          <div class="testimonials-grid" id="testimonials-grid"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           BANDA DE ASESORAMIENTO EDITORIAL PREVIA AL FOOTER
+      ===================================================================== -->
+      <section class="consultation-band" aria-labelledby="consultation-title">
+        <div class="container">
+          <div class="consultation-box reveal">
+            <div class="consultation-box__copy">
+              <span class="eyebrow">Asesoramiento Personalizado</span>
+              <h2 class="consultation-box__title" id="consultation-title">
+                ¿Te acompañamos a elegir tu ritual botánico?
+              </h2>
+              <p class="consultation-box__text">
+                Escribinos directamente por WhatsApp para recibir orientación según las necesidades de tu piel o
+                cabello, o conocé nuestros rituales diarios en Instagram.
+              </p>
+            </div>
+            <div class="consultation-box__actions">
+              <a href="#" data-wa-general target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                <span>Escribir por WhatsApp</span>
+              </a>
+              <a href="#" data-ig-link target="_blank" rel="noopener noreferrer" class="btn btn--outline-olive">
+                <span>Seguir en Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         5. FOOTER (Verde oliva #556B2F con textos beige arena #E1DCD2)
+    ======================================================================= -->
+    <footer class="site-footer" id="contacto">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#inicio" class="brand-logo" aria-label="ORIGEN NATIVA — Volver arriba">
+              <span class="brand-mark" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21C7.5 16.5 7.5 8.5 12 3c4.5 5.5 4.5 13.5 0 18Z" />
+                  <line x1="12" y1="6" x2="12" y2="21" />
+                </svg>
+              </span>
+              <span class="brand-wordmark">
+                <span class="brand-name">ORIGEN NATIVA</span>
+                <span class="brand-tagline">Cosmética Botánica</span>
+              </span>
+            </a>
+
+            <p class="footer-motto">“Cosmética botánica para conectar con tu piel.”</p>
+            <p class="footer-desc">
+              Cuidado facial y capilar 100% natural, vegano, cruelty free y elaborado a mano respetando los ritmos de la
+              naturaleza.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explorar</h3>
+            <ul class="footer-links">
+              <li><a href="#quienes-somos">Quiénes Somos</a></li>
+              <li><a href="#productos">Productos Destacados</a></li>
+              <li><a href="#testimonios">Experiencia de Clientes</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Contacto Directo</h3>
+            <div class="footer-socials">
+              <a
+                href="#"
+                data-wa-general
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Contactar a ORIGEN NATIVA por WhatsApp"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span class="social-link__meta">
+                  <span class="social-link__title">WhatsApp</span>
+                  <span class="social-link__handle" data-wa-display>+54 9 11 0000-0000</span>
+                </span>
+              </a>
+
+              <a
+                href="#"
+                data-ig-link
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Seguir a ORIGEN NATIVA en Instagram"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                <span class="social-link__meta">
+                  <span class="social-link__title">Instagram</span>
+                  <span class="social-link__handle" data-ig-handle>@origennativa</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="footer-year">2026</span> ORIGEN NATIVA. Todos los derechos reservados.</p>
+          <p>100% Natural · Vegano · Cruelty Free · Envases reutilizables</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================================================================
+         MODAL INTERACTIVO DE FICHA TÉCNICA DE PRODUCTO
+    ======================================================================= -->
+    <div class="modal" id="product-modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar ficha de producto">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+
+        <div class="modal__media">
+          <img id="modal-img" src="" alt="" width="900" height="1125" />
+        </div>
+
+        <div class="modal__content">
+          <span class="modal__eyebrow" id="modal-eyebrow"></span>
+          <h3 class="modal__title" id="modal-title"></h3>
+
+          <div class="modal-tabs" role="tablist" aria-label="Información del producto">
+            <button type="button" class="modal-tab is-active" role="tab" aria-selected="true" aria-controls="panel-descripcion" data-tab="descripcion">
+              Descripción
+            </button>
+            <button type="button" class="modal-tab" role="tab" aria-selected="false" aria-controls="panel-beneficios" data-tab="beneficios">
+              Beneficios
+            </button>
+            <button type="button" class="modal-tab" role="tab" aria-selected="false" aria-controls="panel-activos" data-tab="activos">
+              Activos / Fórmula
+            </button>
+            <button type="button" class="modal-tab" role="tab" aria-selected="false" aria-controls="panel-uso" data-tab="uso">
+              Modo de uso
+            </button>
+          </div>
+
+          <div class="modal-panel is-active" id="panel-descripcion" role="tabpanel"></div>
+          <div class="modal-panel" id="panel-beneficios" role="tabpanel"></div>
+          <div class="modal-panel" id="panel-activos" role="tabpanel"></div>
+          <div class="modal-panel" id="panel-uso" role="tabpanel"></div>
+
+          <div class="modal__footer">
+            <span class="modal__note">Elaboración artesanal · Consulta directa</span>
+            <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span>Consultar por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         BOTÓN FLOTANTE DISCRETO DE WHATSAPP
+    ======================================================================= -->
+    <a
+      href="#"
+      data-wa-general
+      target="_blank"
+      rel="noopener noreferrer"
+      class="wa-float"
+      aria-label="Consultar a ORIGEN NATIVA por WhatsApp"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span class="wa-float__label">Consultanos</span>
+    </a>
+
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

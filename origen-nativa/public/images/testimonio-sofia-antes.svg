@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sofía Villalba - Estado inicial del cabello con frizz y sequedad">
+  <defs>
+    <linearGradient id="sAntesBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5DFD4"/>
+      <stop offset="100%" stop-color="#D4CBB9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sAntesBg)"/>
+  <!-- Irregular frizz waves motif -->
+  <g fill="none" stroke="#7A7165" stroke-width="1.8" opacity="0.45" stroke-linecap="round">
+    <path d="M180 220 Q230 185 275 230 T365 210 T460 240 T555 205 T630 235"/>
+    <path d="M165 275 Q225 245 280 290 T380 260 T475 295 T565 262 T640 288"/>
+    <path d="M190 330 Q245 305 295 345 T395 318 T490 348 T580 315 T625 338"/>
+  </g>
+  <circle cx="400" cy="275" r="142" fill="none" stroke="#857B6E" stroke-width="1" stroke-dasharray="4 6" opacity="0.35"/>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4A453F">Semana 1 · Cabello deshidratado y con frizz</text>
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2.4" fill="#6F685F">ESPACIO LISTO PARA FOTO REAL (ANTES)</text>
+</svg>

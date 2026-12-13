@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Valentina Ríos - Estado inicial de piel sensible y reactiva">
+  <defs>
+    <linearGradient id="vAntesBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE0D7"/>
+      <stop offset="100%" stop-color="#D9C9BC"/>
+    </linearGradient>
+    <radialGradient id="vReact" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#D48C76" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D9C9BC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#vAntesBg)"/>
+  <rect width="800" height="600" fill="url(#vReact)"/>
+  <g fill="none" stroke="#9B6E5E" opacity="0.42">
+    <circle cx="400" cy="275" r="142" stroke-width="1.2" stroke-dasharray="3 6"/>
+    <circle cx="400" cy="275" r="92" stroke-width="1.2" stroke-dasharray="6 5"/>
+    <circle cx="400" cy="275" r="46" stroke-width="1"/>
+  </g>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#5C443B">Semana 1 · Piel reactiva, tirante y sensibilizada</text>
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2.4" fill="#7D635A">ESPACIO LISTO PARA FOTO REAL (ANTES)</text>
+</svg>
