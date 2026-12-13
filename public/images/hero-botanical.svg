@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" aria-label="Composición botánica editorial de Origen Nativa con frascos de vidrio ámbar, ramas de olivo y piedra travertino">
+  <defs>
+    <!-- Warm sunlit cream wall gradient -->
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="52%" stop-color="#F5EFE4"/>
+      <stop offset="100%" stop-color="#E7DFD2"/>
+    </linearGradient>
+
+    <!-- Warm golden morning sunlight beam -->
+    <radialGradient id="sunGlow" cx="22%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F7EBD8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E1DCD2" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Architectural niche shading -->
+    <linearGradient id="nicheGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE3D6"/>
+      <stop offset="60%" stop-color="#DFD7C8"/>
+      <stop offset="100%" stop-color="#D4C9B7"/>
+    </linearGradient>
+
+    <!-- Travertine stone plinth top -->
+    <linearGradient id="stoneTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4EFE6"/>
+      <stop offset="50%" stop-color="#EAE3D7"/>
+      <stop offset="100%" stop-color="#DDD4C5"/>
+    </linearGradient>
+
+    <!-- Travertine stone front -->
+    <linearGradient id="stoneFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4DDD0"/>
+      <stop offset="55%" stop-color="#D7CEC0"/>
+      <stop offset="100%" stop-color="#C9BEB0"/>
+    </linearGradient>
+
+    <!-- Amber glass bottle gradient (tall apothecary) -->
+    <linearGradient id="amberTall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A2913"/>
+      <stop offset="18%" stop-color="#7D4A22"/>
+      <stop offset="36%" stop-color="#A86933"/>
+      <stop offset="55%" stop-color="#6F3F1B"/>
+      <stop offset="82%" stop-color="#4B2811"/>
+      <stop offset="100%" stop-color="#2E1709"/>
+    </linearGradient>
+
+    <!-- Amber glass serum bottle gradient (warmer translucent honey) -->
+    <linearGradient id="amberSerum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#583115"/>
+      <stop offset="22%" stop-color="#9A5E28"/>
+      <stop offset="40%" stop-color="#C98743"/>
+      <stop offset="62%" stop-color="#7E481D"/>
+      <stop offset="86%" stop-color="#4D2910"/>
+      <stop offset="100%" stop-color="#311909"/>
+    </linearGradient>
+
+    <!-- Glass specular highlight -->
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.58"/>
+      <stop offset="40%" stop-color="#FFFDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Matte terracotta vessel -->
+    <linearGradient id="terracottaClay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D98367"/>
+      <stop offset="48%" stop-color="#C86D51"/>
+      <stop offset="100%" stop-color="#9C4E37"/>
+    </linearGradient>
+
+    <!-- Cotton label paper -->
+    <linearGradient id="labelCream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFEAE0"/>
+      <stop offset="25%" stop-color="#FDFBF7"/>
+      <stop offset="75%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E3DCCF"/>
+    </linearGradient>
+
+    <!-- Matte charcoal pump -->
+    <linearGradient id="pumpDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1E1D"/>
+      <stop offset="35%" stop-color="#3E3D3B"/>
+      <stop offset="75%" stop-color="#252524"/>
+      <stop offset="100%" stop-color="#171716"/>
+    </linearGradient>
+
+    <!-- Soft blur for sunlight leaf shadows -->
+    <filter id="leafShadowBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="softDrop" x="-25%" y="-25%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="subtleGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise"/>
+      <feComponentTransfer in="grayNoise" result="faintNoise">
+        <feFuncA type="linear" slope="0.035"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="faintNoise" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#subtleGrain)">
+    <!-- Background sunlit plaster wall -->
+    <rect width="1200" height="960" fill="url(#wallBg)"/>
+    <rect width="1200" height="960" fill="url(#sunGlow)"/>
+
+    <!-- Architectural arched plaster niche -->
+    <path d="M235 960 L235 370 C235 165 395 65 600 65 C805 65 965 165 965 370 L965 960 Z" fill="url(#nicheGrad)" opacity="0.62"/>
+    <path d="M258 960 L258 378 C258 188 408 92 600 92 C792 92 942 188 942 378 L942 960 Z" fill="#F8F4EC" opacity="0.52"/>
+
+    <!-- Dappled morning botanical shadows on plaster wall -->
+    <g filter="url(#leafShadowBlur)" opacity="0.22" fill="#556B2F">
+      <path d="M120 110 C220 150 320 225 430 330 C330 270 215 215 110 175 Z"/>
+      <ellipse cx="275" cy="185" rx="68" ry="18" transform="rotate(-24 275 185)"/>
+      <ellipse cx="365" cy="245" rx="76" ry="19" transform="rotate(14 365 245)"/>
+      <ellipse cx="215" cy="255" rx="64" ry="17" transform="rotate(28 215 255)"/>
+      <ellipse cx="455" cy="310" rx="58" ry="15" transform="rotate(-12 455 310)"/>
+      <ellipse cx="965" cy="220" rx="90" ry="22" transform="rotate(-35 965 220)"/>
+      <ellipse cx="1020" cy="310" rx="82" ry="18" transform="rotate(-18 1020 310)"/>
+      <ellipse cx="910" cy="340" rx="70" ry="16" transform="rotate(-42 910 340)"/>
+    </g>
+
+    <!-- Warm horizontal plaster floor / table horizon -->
+    <rect x="0" y="710" width="1200" height="250" fill="#ECE6DA"/>
+    <line x1="0" y1="710" x2="1200" y2="710" stroke="#DDD5C7" stroke-width="1.5"/>
+
+    <!-- Cast diagonal sunlight shadow of the plinth -->
+    <polygon points="845,705 1140,805 1140,915 290,895 250,825" fill="#BFB4A3" opacity="0.34" filter="url(#softDrop)"/>
+
+    <!-- Lower travertine stone block (left secondary step) -->
+    <g>
+      <polygon points="155,738 475,716 515,745 190,770" fill="url(#stoneTop)"/>
+      <polygon points="155,738 190,770 190,858 155,826" fill="#C9BEB0"/>
+      <polygon points="190,770 515,745 515,838 190,858" fill="url(#stoneFront)"/>
+      <!-- Natural travertine pores -->
+      <ellipse cx="265" cy="805" rx="14" ry="2.2" fill="#B9AE9E" opacity="0.45"/>
+      <ellipse cx="380" cy="788" rx="22" ry="2.5" fill="#B9AE9E" opacity="0.35"/>
+      <ellipse cx="445" cy="818" rx="12" ry="1.8" fill="#B9AE9E" opacity="0.4"/>
+    </g>
+
+    <!-- Main architectural travertine plinth (center) -->
+    <g>
+      <polygon points="340,655 855,655 895,688 300,688" fill="url(#stoneTop)"/>
+      <rect x="300" y="688" width="595" height="148" rx="3" fill="url(#stoneFront)"/>
+      <line x1="300" y1="688" x2="895" y2="688" stroke="#FAF6EE" stroke-width="2" opacity="0.8"/>
+      <!-- Subtle travertine stone veins -->
+      <path d="M330 732 Q460 724 580 736 T840 728" fill="none" stroke="#C0B5A5" stroke-width="1.5" opacity="0.5"/>
+      <path d="M360 785 Q520 778 680 792 T860 782" fill="none" stroke="#C0B5A5" stroke-width="1.2" opacity="0.42"/>
+      <ellipse cx="420" cy="755" rx="18" ry="2.6" fill="#B5AA9A" opacity="0.38"/>
+      <ellipse cx="725" cy="762" rx="24" ry="2.8" fill="#B5AA9A" opacity="0.34"/>
+    </g>
+
+    <!-- Soft ambient shadows under objects on plinth -->
+    <ellipse cx="525" cy="676" rx="108" ry="17" fill="#7D6F5E" opacity="0.32" filter="url(#softDrop)"/>
+    <ellipse cx="702" cy="680" rx="74" ry="14" fill="#7D6F5E" opacity="0.35" filter="url(#softDrop)"/>
+    <ellipse cx="308" cy="744" rx="84" ry="13" fill="#7D6F5E" opacity="0.28" filter="url(#softDrop)"/>
+
+    <!-- Olive branch behind tall bottle (organic botanical accent) -->
+    <g stroke="#556B2F" fill="#556B2F">
+      <path d="M620 662 C675 565 735 450 845 312" fill="none" stroke="#4D6129" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M688 538 C730 508 775 492 838 475" fill="none" stroke="#4D6129" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M748 432 C725 385 722 335 732 282" fill="none" stroke="#4D6129" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Olive leaves with light/dark botanical shading -->
+      <path d="M845 312 C868 278 898 256 912 246 C882 252 854 275 845 312 Z" fill="#637A39"/>
+      <path d="M812 355 C854 334 892 330 924 336 C888 358 846 365 812 355 Z" fill="#556B2F"/>
+      <path d="M792 375 C775 335 782 294 798 265 C812 302 808 342 792 375 Z" fill="#708744"/>
+      <path d="M750 426 C795 410 840 412 878 424 C835 442 786 444 750 426 Z" fill="#4B5F28"/>
+      <path d="M732 282 C710 245 706 210 715 182 C735 212 742 248 732 282 Z" fill="#6D8442"/>
+      <path d="M726 335 C684 316 656 292 638 266 C678 278 708 305 726 335 Z" fill="#5B7233"/>
+      <path d="M784 490 C826 472 868 474 902 486 C862 504 818 506 784 490 Z" fill="#637A39"/>
+      <path d="M735 516 C754 550 784 574 816 586 C795 550 768 525 735 516 Z" fill="#4B5F28"/>
+      <path d="M675 568 C714 556 752 560 785 574 C746 588 706 586 675 568 Z" fill="#6D8442"/>
+    </g>
+
+    <!-- TALL AMBER APOTHECARY SHAMPOO BOTTLE (Center-Left) -->
+    <g transform="translate(418, 224)">
+      <!-- Pump actuator & nozzle -->
+      <path d="M78 32 L134 32 C142 32 146 37 146 43 L146 48 L128 48 L124 44 L80 44 Z" fill="url(#pumpDark)"/>
+      <rect x="64" y="26" width="38" height="22" rx="4" fill="url(#pumpDark)"/>
+      <rect x="74" y="48" width="18" height="22" fill="#2A2928"/>
+      <!-- Ribbed collar -->
+      <rect x="52" y="68" width="62" height="28" rx="4" fill="url(#pumpDark)"/>
+      <line x1="58" y1="68" x2="58" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+      <line x1="66" y1="68" x2="66" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+      <line x1="74" y1="68" x2="74" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+      <line x1="82" y1="68" x2="82" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+      <line x1="90" y1="68" x2="90" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+      <line x1="98" y1="68" x2="98" y2="96" stroke="#4D4C4A" stroke-width="1" opacity="0.5"/>
+
+      <!-- Glass shoulder & body -->
+      <path d="M56 96 L110 96 L110 112 C110 128 164 142 164 186 L164 432 C164 444 154 452 140 452 L26 452 C12 452 2 444 2 432 L2 186 C2 142 56 128 56 112 Z" fill="url(#amberTall)"/>
+
+      <!-- Glass base thickness -->
+      <path d="M4 422 C4 434 14 440 28 440 L138 440 C152 440 162 434 162 422 L162 434 C162 444 152 452 138 452 L28 452 C14 452 4 444 4 434 Z" fill="#2A1508" opacity="0.72"/>
+
+      <!-- Specular highlights on amber glass -->
+      <path d="M22 184 C22 152 54 138 62 122 L68 126 C58 144 38 158 38 188 L38 424 L22 424 Z" fill="url(#glassShine)"/>
+      <rect x="142" y="182" width="7" height="242" rx="3" fill="#FFF7EA" opacity="0.16"/>
+
+      <!-- Minimalist cotton paper apothecary label -->
+      <rect x="10" y="218" width="146" height="178" rx="2" fill="url(#labelCream)"/>
+      <rect x="17" y="225" width="132" height="164" fill="none" stroke="#D8D0C3" stroke-width="0.9"/>
+
+      <!-- Botanical leaf monogram on label -->
+      <g transform="translate(83, 250)" fill="none" stroke="#556B2F" stroke-width="1.2">
+        <path d="M0 14 C-7 5 -7 -5 0 -13 C7 -5 7 5 0 14 Z"/>
+        <line x1="0" y1="-10" x2="0" y2="14"/>
+      </g>
+
+      <!-- Editorial label typography -->
+      <text x="83" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" letter-spacing="3.2" fill="#2B2B2B">ORIGEN</text>
+      <text x="83" y="302" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" letter-spacing="3.2" fill="#556B2F">NATIVA</text>
+      <line x1="48" y1="315" x2="118" y2="315" stroke="#C86D51" stroke-width="0.9" opacity="0.75"/>
+      <text x="83" y="336" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2" fill="#2B2B2B">SHAMPOO VEGETAL</text>
+      <text x="83" y="352" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="7" letter-spacing="1.2" fill="#6F6A62">SIN SULFATOS · 100% NATURAL</text>
+      <text x="83" y="376" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="8.5" fill="#556B2F">250 ml · Elaborado a mano</text>
+    </g>
+
+    <!-- 30 ML AMBER SERUM DROPPER BOTTLE (Center-Right Foreground) -->
+    <g transform="translate(626, 396)">
+      <!-- Silicone dropper bulb -->
+      <path d="M46 20 C46 5 55 0 68 0 C81 0 90 5 90 20 L92 64 L44 64 Z" fill="url(#pumpDark)"/>
+      <path d="M54 12 C56 6 62 4 66 4 L64 58 L54 58 Z" fill="#FFFFFF" opacity="0.1"/>
+      <!-- Ribbed dropper cap collar -->
+      <rect x="34" y="64" width="68" height="32" rx="4" fill="url(#pumpDark)"/>
+      <line x1="44" y1="64" x2="44" y2="96" stroke="#575552" stroke-width="1" opacity="0.45"/>
+      <line x1="56" y1="64" x2="56" y2="96" stroke="#575552" stroke-width="1" opacity="0.45"/>
+      <line x1="68" y1="64" x2="68" y2="96" stroke="#575552" stroke-width="1" opacity="0.45"/>
+      <line x1="80" y1="64" x2="80" y2="96" stroke="#575552" stroke-width="1" opacity="0.45"/>
+      <line x1="92" y1="64" x2="92" y2="96" stroke="#575552" stroke-width="1" opacity="0.45"/>
+
+      <!-- Amber glass bottle shoulder & body -->
+      <path d="M40 96 L96 96 L96 105 C96 118 134 124 134 156 L134 266 C134 277 125 284 112 284 L24 284 C11 284 2 277 2 266 L2 156 C2 124 40 118 40 105 Z" fill="url(#amberSerum)"/>
+
+      <!-- Golden luminous liquid core refraction -->
+      <ellipse cx="64" cy="215" rx="42" ry="52" fill="#E3A557" opacity="0.22"/>
+
+      <!-- Specular glass sheen -->
+      <path d="M18 156 C18 136 42 126 48 112 L54 116 C46 130 32 140 32 158 L32 262 L18 262 Z" fill="url(#glassShine)"/>
+      <rect x="116" y="154" width="5" height="106" rx="2.5" fill="#FFFDF8" opacity="0.18"/>
+
+      <!-- Minimalist cotton paper serum label -->
+      <rect x="8" y="158" width="120" height="102" rx="2" fill="url(#labelCream)"/>
+      <rect x="14" y="164" width="108" height="90" fill="none" stroke="#D8D0C3" stroke-width="0.8"/>
+      <text x="68" y="188" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" letter-spacing="2.6" fill="#2B2B2B">ORIGEN NATIVA</text>
+      <line x1="42" y1="197" x2="94" y2="197" stroke="#556B2F" stroke-width="0.8" opacity="0.65"/>
+      <text x="68" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#2B2B2B">SÉRUM EXFOLIANTE</text>
+      <text x="68" y="229" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="6.5" letter-spacing="1" fill="#6F6A62">SAUCE BLANCO · CALÉNDULA</text>
+      <text x="68" y="246" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="8" fill="#C86D51">30 ml</text>
+    </g>
+
+    <!-- HANDMADE TERRACOTTA CERAMIC BOWL WITH CALENDULA PETALS (Left Lower Stone) -->
+    <g transform="translate(216, 650)">
+      <!-- Terracotta dish silhouette -->
+      <path d="M12 46 C12 88 48 104 94 104 C140 104 176 88 176 46 Z" fill="url(#terracottaClay)"/>
+      <ellipse cx="94" cy="46" rx="82" ry="16" fill="#A9543B"/>
+      <ellipse cx="94" cy="48" rx="72" ry="12" fill="#8C432D"/>
+      <!-- Dried golden calendula petals nestled in ceramic dish -->
+      <g fill="#E5A94C">
+        <ellipse cx="64" cy="46" rx="14" ry="5" transform="rotate(-14 64 46)"/>
+        <ellipse cx="92" cy="43" rx="16" ry="5.5" transform="rotate(8 92 43)" fill="#D99034"/>
+        <ellipse cx="118" cy="47" rx="13" ry="4.5" transform="rotate(20 118 47)"/>
+        <ellipse cx="78" cy="50" rx="11" ry="4" transform="rotate(-5 78 50)" fill="#F0BE6B"/>
+        <ellipse cx="106" cy="50" rx="12" ry="4" transform="rotate(-18 106 50)" fill="#C97E28"/>
+      </g>
+      <!-- Specular clay rim light -->
+      <path d="M22 52 C42 62 146 62 166 52" fill="none" stroke="#EBA38C" stroke-width="1.6" opacity="0.55"/>
+    </g>
+
+    <!-- Delicate resting botanical sprig in foreground -->
+    <g transform="translate(765, 654)" opacity="0.92">
+      <path d="M0 32 C42 20 88 16 142 26" fill="none" stroke="#556B2F" stroke-width="2" stroke-linecap="round"/>
+      <path d="M35 24 C45 8 64 4 78 8 C66 20 50 26 35 24 Z" fill="#637A39"/>
+      <path d="M72 20 C88 6 108 6 122 14 C106 24 88 26 72 20 Z" fill="#556B2F"/>
+      <path d="M54 24 C68 34 86 38 102 36 C88 26 70 22 54 24 Z" fill="#4A5E27"/>
+    </g>
+
+    <!-- Editorial fine architectural frame accent -->
+    <rect x="32" y="32" width="1136" height="896" fill="none" stroke="#556B2F" stroke-width="0.9" opacity="0.16"/>
+  </g>
+</svg>

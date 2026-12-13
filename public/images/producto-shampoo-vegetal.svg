@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="Shampoo Vegetal sin sulfatos ni parabenos - Origen Nativa">
+  <defs>
+    <linearGradient id="bgVeg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="56%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E1DCD2"/>
+    </linearGradient>
+    <radialGradient id="glowVeg" cx="72%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E1DCD2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amberVeg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#402310"/>
+      <stop offset="18%" stop-color="#76451F"/>
+      <stop offset="36%" stop-color="#9E622E"/>
+      <stop offset="58%" stop-color="#653817"/>
+      <stop offset="84%" stop-color="#3E210E"/>
+      <stop offset="100%" stop-color="#271307"/>
+    </linearGradient>
+    <linearGradient id="pumpVeg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1E1D"/>
+      <stop offset="34%" stop-color="#403F3D"/>
+      <stop offset="76%" stop-color="#252423"/>
+      <stop offset="100%" stop-color="#161615"/>
+    </linearGradient>
+    <linearGradient id="labelVeg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDE7DC"/>
+      <stop offset="25%" stop-color="#FDFBF7"/>
+      <stop offset="78%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#DFD7C8"/>
+    </linearGradient>
+    <linearGradient id="shineVeg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.54"/>
+      <stop offset="48%" stop-color="#FFFDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stoneVegTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#DDD4C5"/>
+    </linearGradient>
+    <linearGradient id="stoneVegFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFD7C9"/>
+      <stop offset="100%" stop-color="#C5BAAA"/>
+    </linearGradient>
+    <filter id="blurV" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grainV">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="f"><feFuncA type="linear" slope="0.032"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="f" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#grainV)">
+    <rect width="900" height="1125" fill="url(#bgVeg)"/>
+    <rect width="900" height="1125" fill="url(#glowVeg)"/>
+
+    <!-- Soft organic circular architectural backdrop -->
+    <circle cx="450" cy="480" r="300" fill="#E7E0D3" opacity="0.62"/>
+
+    <!-- Botanical leaf wall shadows -->
+    <g filter="url(#blurV)" opacity="0.2" fill="#556B2F">
+      <ellipse cx="705" cy="240" rx="108" ry="24" transform="rotate(-30 705 240)"/>
+      <ellipse cx="645" cy="340" rx="92" ry="20" transform="rotate(-12 645 340)"/>
+      <ellipse cx="205" cy="315" rx="88" ry="20" transform="rotate(22 205 315)"/>
+    </g>
+
+    <!-- Fresh olive & botanical branch behind bottle -->
+    <g>
+      <path d="M235 812 C210 660 225 495 162 320" fill="none" stroke="#4D6129" stroke-width="3" stroke-linecap="round"/>
+      <path d="M196 475 C152 442 122 406 105 365 C148 380 180 416 196 475 Z" fill="#556B2F"/>
+      <path d="M214 556 C254 518 282 478 298 436 C256 458 228 502 214 556 Z" fill="#68803E"/>
+      <path d="M218 632 C172 606 142 574 122 536 C166 550 198 584 218 632 Z" fill="#4B5F28"/>
+      <path d="M174 378 C210 342 232 302 242 262 C204 288 182 330 174 378 Z" fill="#708744"/>
+
+      <!-- Secondary delicate sprig right -->
+      <path d="M640 812 C682 690 712 585 768 470" fill="none" stroke="#556B2F" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M712 586 C754 562 790 554 824 560 C792 586 752 596 712 586 Z" fill="#637A39"/>
+      <path d="M686 654 C644 630 618 600 604 566 C642 580 672 612 686 654 Z" fill="#4D6129"/>
+      <path d="M742 518 C726 474 732 434 748 402 C762 438 758 480 742 518 Z" fill="#556B2F"/>
+    </g>
+
+    <!-- Studio surface -->
+    <rect x="0" y="846" width="900" height="279" fill="#EAE3D7"/>
+
+    <!-- Travertine stone pedestal -->
+    <ellipse cx="468" cy="968" rx="285" ry="34" fill="#A99C8A" opacity="0.32" filter="url(#blurV)"/>
+    <polygon points="196,808 704,808 738,838 162,838" fill="url(#stoneVegTop)"/>
+    <rect x="162" y="838" width="576" height="126" rx="3" fill="url(#stoneVegFront)"/>
+    <line x1="162" y1="838" x2="738" y2="838" stroke="#FAF6EE" stroke-width="2" opacity="0.78"/>
+    <ellipse cx="330" cy="898" rx="24" ry="3" fill="#B4A897" opacity="0.4"/>
+    <ellipse cx="595" cy="916" rx="18" ry="2.5" fill="#B4A897" opacity="0.36"/>
+
+    <!-- Bottle shadow -->
+    <ellipse cx="458" cy="826" rx="152" ry="20" fill="#736350" opacity="0.36" filter="url(#blurV)"/>
+
+    <!-- 250 ML AMBER PUMP SHAMPOO BOTTLE -->
+    <g transform="translate(314, 152)">
+      <!-- Sleek Matte Black Pump Dispenser -->
+      <path d="M126 38 L226 38 C238 38 244 46 244 54 L244 62 L214 62 L206 55 L130 55 Z" fill="url(#pumpVeg)"/>
+      <rect x="104" y="28" width="64" height="36" rx="6" fill="url(#pumpVeg)"/>
+      <rect x="120" y="64" width="32" height="34" fill="#2A2928"/>
+      <!-- Ribbed collar -->
+      <rect x="86" y="96" width="100" height="44" rx="6" fill="url(#pumpVeg)"/>
+      <g stroke="#545350" stroke-width="1.4" opacity="0.48">
+        <line x1="100" y1="96" x2="100" y2="140"/>
+        <line x1="114" y1="96" x2="114" y2="140"/>
+        <line x1="128" y1="96" x2="128" y2="140"/>
+        <line x1="142" y1="96" x2="142" y2="140"/>
+        <line x1="156" y1="96" x2="156" y2="140"/>
+        <line x1="170" y1="96" x2="170" y2="140"/>
+      </g>
+
+      <!-- Apothecary amber glass body -->
+      <path d="M92 140 L180 140 L180 166 C180 192 268 214 268 282 L268 640 C268 660 252 674 230 674 L42 674 C20 674 4 660 4 640 L4 282 C4 214 92 192 92 166 Z" fill="url(#amberVeg)"/>
+
+      <!-- Glass thickness base -->
+      <path d="M8 628 C8 646 24 656 46 656 L226 656 C248 656 264 646 264 628 L264 646 C264 662 248 674 226 674 L46 674 C24 674 8 662 8 646 Z" fill="#211005" opacity="0.72"/>
+
+      <!-- Specular amber glass shine -->
+      <path d="M34 282 C34 232 88 210 100 182 L112 188 C98 218 62 242 62 288 L62 630 L34 630 Z" fill="url(#shineVeg)"/>
+      <rect x="234" y="280" width="10" height="346" rx="5" fill="#FFFDF7" opacity="0.16"/>
+
+      <!-- Minimalist Cotton Label -->
+      <rect x="16" y="318" width="240" height="278" rx="3" fill="url(#labelVeg)"/>
+      <rect x="26" y="328" width="220" height="258" fill="none" stroke="#D5CCBE" stroke-width="1.1"/>
+
+      <!-- Olive botanical mark -->
+      <g transform="translate(136, 366)" fill="none" stroke="#556B2F" stroke-width="1.4">
+        <path d="M0 16 C-8 6 -8 -6 0 -15 C8 -6 8 6 0 16 Z"/>
+        <line x1="0" y1="-12" x2="0" y2="16"/>
+      </g>
+
+      <text x="136" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5.2" fill="#2B2B2B">ORIGEN</text>
+      <text x="136" y="432" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5.2" fill="#556B2F">NATIVA</text>
+      <line x1="84" y1="450" x2="188" y2="450" stroke="#C86D51" stroke-width="1" opacity="0.75"/>
+      <text x="136" y="482" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="2.8" fill="#2B2B2B">SHAMPOO VEGETAL</text>
+      <text x="136" y="504" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" letter-spacing="1.4" fill="#6F6960">LIMPIEZA CAPILAR SUAVE</text>
+      <text x="136" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" letter-spacing="1.2" fill="#6F6960">TENSOACTIVOS DE COCO · SIN SULFATOS</text>
+      <text x="136" y="560" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#556B2F">100% Vegano · Elaborado a mano</text>
+    </g>
+
+    <!-- Organic coconut shell botanical accent resting right -->
+    <g transform="translate(625, 774)">
+      <path d="M0 44 C10 14 48 0 84 12 C98 18 106 32 104 46 C76 58 26 58 0 44 Z" fill="#6E4C36"/>
+      <path d="M12 42 C20 20 50 10 80 20 C88 24 94 34 92 42 C68 50 32 50 12 42 Z" fill="#F7F3EA"/>
+      <path d="M24 40 C32 28 54 22 76 28 C64 38 42 42 24 40 Z" fill="#E6DFD2"/>
+    </g>
+
+    <rect x="28" y="28" width="844" height="1069" fill="none" stroke="#556B2F" stroke-width="0.9" opacity="0.16"/>
+  </g>
+</svg>
